@@ -25,6 +25,10 @@ Set `NODE_ENV=production`, `APP_URL=https://your-domain`, `SEED_DEMO_DATA=false`
 HTTPS reverse proxy. Run from the project folder. It needs an always-on server (not serverless),
 because reminders are checked every minute. Run a single instance.
 
+Vercel is configured to publish `dist/web` as a static frontend. It does not run the Node backend,
+so API-dependent features, persistence, reminders, and feed refreshes will not work there. Use an
+always-on Node host for the complete application.
+
 ## Test
     npm test            # 18 API and unit tests, in-memory SQLite
     npm run typecheck

@@ -1,0 +1,15 @@
+{
+  "items": [
+    {
+      "productId": "example-0001",
+      "name": "EXAMPLE ONLY - replace with real data",
+      "brand": "Example Brand",
+      "category": "serum",
+      "ingredients": ["Aqua", "Niacinamide"],
+      "price": 100,
+      "mrp": 120,
+      "url": "https://example.com/product",
+      "updatedAt": "2026-12-12T00:00:00Z"
+    }
+  ]
+}

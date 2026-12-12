@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blush: #d5b9b8;
+  --color-plum: #766477;
+  --color-ivory: #f5f0e9;
+  --color-deep: #514151;
+  --color-sage: #b6b8a5;
+  --color-ink: #39333a;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+}
+
+@layer base {
+  body { @apply bg-ivory text-ink font-sans antialiased leading-relaxed; }
+  h1, h2, h3 { @apply font-display text-deep leading-tight; }
+  h1 { @apply text-3xl font-semibold; }
+  h2 { @apply text-xl font-semibold; }
+  h3 { @apply text-base font-semibold; }
+  :focus-visible { outline: 2px solid var(--color-deep); outline-offset: 2px; }
+}
+
+@layer components {
+  .card { @apply rounded-lg border border-blush/60 bg-white/70 p-5 min-w-0; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-md bg-deep px-4 py-2 text-sm font-medium text-ivory cursor-pointer hover:bg-ink disabled:opacity-50 disabled:cursor-default; }
+  .btn-alt { @apply inline-flex items-center justify-center gap-2 rounded-md border border-plum/50 px-3 py-1.5 text-sm font-medium text-deep cursor-pointer hover:bg-blush/30 disabled:opacity-50; }
+  .btn-on { @apply bg-deep text-ivory hover:bg-ink; }
+  .input { @apply w-full rounded-md border border-plum/40 bg-white px-3 py-2 text-sm; }
+  .label { @apply mb-1 block text-sm font-medium text-deep; }
+  .tag { @apply inline-block rounded bg-sage/40 px-2 py-0.5 text-xs font-medium text-ink; }
+  .tag-mock { @apply inline-block rounded border border-deep px-2 py-0.5 text-xs font-bold tracking-wide text-deep; }
+  .muted { @apply text-sm text-plum; }
+  .warn { @apply rounded-md border-l-4 border-deep bg-blush/40 px-3 py-2 text-sm; }
+  .link { @apply font-medium text-deep underline underline-offset-2; }
+}
